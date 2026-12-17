@@ -1,12 +1,17 @@
-# STEAM — E-commerce Design Presentation
+# STEAM — The Streetwear Edit
 
-Three connected, responsive presentation experiences for STEAM, prepared by USESE MEDIA:
+STEAM's selected direction is now a single responsive React and TypeScript storefront. The interface uses mock catalogue data and client-side interactions; no server, authentication, payment processing or order API is connected.
 
-- **Presentation:** a client-facing introduction to both design directions.
-- **The Premium Collection:** an editorial, quiet and refined storefront.
-- **The Streetwear Edit:** a high contrast storefront with its own typography, lime accent and bolder campaign layouts.
+## Frontend features
 
-Both storefronts share 16 sample products and include category filtering, sorting, search, product detail and size selection, wishlist, a cart saved in local storage, quantity controls, subtotal calculation and a demonstrative checkout. Checkout collects no payment. About, contact and newsletter sections are included. Product copy and contact details are illustrative placeholders.
+- Homepage with category discovery, new arrivals, bestsellers, campaign feature and brand story.
+- Product catalogue with search, category filters, popularity/newest/price sorting and Naira pricing.
+- Product details with size and colour selection, quantity controls and wishlist action.
+- Cart and wishlist persisted in local storage, plus a demonstration checkout.
+- About and contact pages with client-side form validation and success feedback.
+- Supplied STEAM logo and responsive layouts for mobile through desktop.
+
+Mock catalogue data and local persistence live in `src/services/`; shared domain types live in `src/types/`. Replace those service boundaries with API calls in the next phase.
 
 ## Run locally
 
@@ -17,14 +22,11 @@ npm install
 npm run dev
 ```
 
-Open the local address printed by Vite. The presentation is the starting page; use its two concept cards to view each storefront. Product photography is loaded from Unsplash and Google Fonts are loaded from Google Fonts, so those visual assets need an internet connection.
+Product photographs and Google Fonts are loaded externally and need an internet connection. Prices, product copy and checkout behavior are demonstration content.
 
-## Build
+## Checks
 
 ```sh
+npm run typecheck
 npm run build
-npm run preview
 ```
-
-The supplied STEAM logo remains in `public/brand/main icon black.webp` and is used as provided.
-# steam_website

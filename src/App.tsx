@@ -14,6 +14,14 @@ import {
   Sparkles,
   X,
 } from "lucide-react";
+import {
+  FaFacebookF,
+  FaTiktok,
+  FaXTwitter,
+  FaWhatsapp,
+  FaEnvelope,
+  FaPhone
+} from 'react-icons/fa6';
 import type { CartItem, Product } from "./types/store";
 import { categories } from "./types/store";
 import { getProductById, products } from "./services/productService";
@@ -448,27 +456,35 @@ function App() {
         </div>
         <div>
           <span className="eyebrow">FOLLOW THE GOOD</span>
-          <a
-            href="https://www.facebook.com/share/1EY1uNT2Em/?mibextid=wwXIfr"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Facebook ↗
-          </a>
-          <a
-            href="https://tiktok.com/@steam_wear"
-            target="_blank"
-            rel="noreferrer"
-          >
-            TikTok ↗
-          </a>
-          <a
-            href="https://x.com/steam_wear?s=11"
-            target="_blank"
-            rel="noreferrer"
-          >
-            X ↗
-          </a>
+          <div className="social-links">
+                <a
+                    href="https://www.facebook.com/share/1EY1uNT2Em/?mibextid=wwXIfr"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Facebook"
+                >
+                    <FaFacebookF />
+                </a>
+
+                <a
+                    href="https://tiktok.com/@steam_wear"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="TikTok"
+                >
+                    <FaTiktok />
+                </a>
+
+                <a
+                    href="https://x.com/steam_wear?s=11"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="X"
+                >
+                    <FaXTwitter />
+                </a>
+
+            </div>
         </div>
       </div>
       <div className="footer-bottom">
@@ -874,41 +890,57 @@ function App() {
         <div className="contact-layout">
           <div>
             <span className="eyebrow">GET IN TOUCH</span>
-            <a href="mailto:hello@steam.ng">
-              steam_wears@steam.ng <ArrowUpRight />
-            </a>
-            <a href="tel:+2348062898905">
-              +234 806 289 8905 <ArrowUpRight />
-            </a>
-            <a
-              href="https://wa.me/2348062898905"
-              target="_blank"
-              rel="noreferrer"
-            >
-              WHATSAPP US <ArrowUpRight />
-            </a>
+            <div className="contact-methods">
+                <a href="mailto:steam_wears@steam.ng">
+                    <FaEnvelope />
+                    <span>steam_wears@steam.ng</span>
+                </a>
+
+                <a href="tel:+2348062898905">
+                    <FaPhone />
+                    <span>+234 806 289 8905</span>
+                </a>
+
+                <a
+                    href="https://wa.me/2348062898905"
+                    target="_blank"
+                    rel="noreferrer"
+                >
+                    <FaWhatsapp />
+                    <span>WHATSAPP US</span>
+                </a>
+
+            </div>
             <span className="eyebrow">AROUND THE INTERNET</span>
-            <a
-              href="https://www.facebook.com/share/1EY1uNT2Em/?mibextid=wwXIfr"
-              target="_blank"
-              rel="noreferrer"
-            >
-              FACEBOOK ↗
-            </a>
-            <a
-              href="https://tiktok.com/@steam_wear"
-              target="_blank"
-              rel="noreferrer"
-            >
-              TIKTOK ↗
-            </a>
-            <a
-              href="https://x.com/steam_wear?s=11"
-              target="_blank"
-              rel="noreferrer"
-            >
-              X ↗
-            </a>
+            <div className="social-links">
+                    <a
+                        href="https://www.facebook.com/share/1EY1uNT2Em/?mibextid=wwXIfr"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="Facebook"
+                    >
+                        <FaFacebookF />
+                    </a>
+
+                    <a
+                        href="https://tiktok.com/@steam_wear"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="TikTok"
+                    >
+                        <FaTiktok />
+                    </a>
+
+                    <a
+                        href="https://x.com/steam_wear?s=11"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="X"
+                    >
+                        <FaXTwitter />
+                    </a>
+
+            </div>
           </div>
           <form
             onSubmit={(e) => {

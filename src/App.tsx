@@ -473,7 +473,7 @@ function App() {
       </div>
       <div className="footer-bottom">
         <span>© STEAM 2026</span>
-        <span>INDEPENDENT BY DESIGN.</span>
+        <span>USESE MEDIA DESIGN.</span>
         <button onClick={() => go("home")}>BACK TO THE DROP ↗</button>
       </div>
     </footer>

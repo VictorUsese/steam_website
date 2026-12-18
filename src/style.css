@@ -911,10 +911,10 @@ select:focus-visible {
 .info-values > div > span {
   font-family: var(--display);
   font-size: 10px;
-  color: var(--gold);
+  color:  #727c43;
 }
 .info-values h3 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 400;
   font-size: 21px;
 }
